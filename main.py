@@ -2,6 +2,8 @@ import streamlit as st
 from prediction_helper import predict 
 
 
+import utils.transport
+import utils.session
 st.set_page_config(page_title="BKC Finance: Credit Risk Modelling", page_icon="📊")
 st.title("BKC Finance: Credit Risk Modelling")
 
